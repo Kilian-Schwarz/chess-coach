@@ -99,7 +99,7 @@ jobs:
             --version "${{ needs.notes.outputs.version }}" --notes artifacts/notes/notes.md --out artifacts/update.json \
             --macos "artifacts/mac/ChessCoach-${{ needs.notes.outputs.version }}-macos.zip" \
             --windows "artifacts/windows/ChessCoach-${{ needs.notes.outputs.version }}-windows-x64.zip"
-      - uses: softprops/action-gh-release@efb35369e0ad2afab669f228072c1b0d510eae64 # v3.0.3
+      - uses: softprops/action-gh-release@88b783939ccdbabad21b9a37510aed7fad5f2e60 # v3.0.5
         with:
           body_path: artifacts/notes/notes.md
           files: |
